@@ -34,7 +34,7 @@
 | 저장소 | 내용 | 기술 |
 | --- | --- | --- |
 | [showmoa-backend](https://github.com/dawn-guys/showmoa-backend) | API 서버, KOPIS 공연 데이터 매일 동기화, 서버 배포·운영 | Java 21, Spring Boot 4.1, PostgreSQL + PostGIS, Valkey, Docker Compose |
-| [find-theatre-frontend](https://github.com/dawn-guys/find-theatre-frontend) | 모바일 웹 화면과 사용자 경험 (탐색, 지도, 찜, 캘린더, 상세) | TypeScript, Next.js 16, React 19, Tailwind CSS |
+| [showmoa-frontend](https://github.com/dawn-guys/find-theatre-frontend) | 모바일 웹 화면과 사용자 경험 (탐색, 지도, 찜, 캘린더, 상세) | TypeScript, Next.js 16, React 19, Tailwind CSS |
 
 ## 팀
 
@@ -42,8 +42,8 @@
 | --- | --- | --- |
 | 곽&#8288;다&#8288;윗 | PO | 요구사항 정의, 우선순위, 의사결정 기록, 공연·예술 도메인 지식, 지도 기반 탐색 API |
 | 양&#8288;덕&#8288;관 | CTO | API 설계, KOPIS 데이터 수집·동기화, 실행 환경·설정, 서버 배포·운영, 모니터링·성능 측정 |
-| 이&#8288;준&#8288;호 | 프론트엔드·디자인·백엔드 | 화면 설계, 사용자 인터랙션 구현, 찜·캘린더 API |
-| 장&#8288;준&#8288;영 | 백엔드·QA | 공연 검색·조회 API, 회원 관리·인증, UI/UX와 품질 확인, 테스트 |
+| 이&#8288;준&#8288;호 | FullStack·Design | 디자인 및 UIUX, FE 전체 개발, BE 찜·캘린더 API |
+| 장&#8288;준&#8288;영 | BE·QA | 공연 검색·조회 API, 회원 관리·인증, UI/UX와 품질 확인, 테스트 |
 
 개발 기간: 2026.08.14 ~ 진행 중 (기획 포함)
 
